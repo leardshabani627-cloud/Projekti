@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studentet - Sistemi i Menaxhimit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistemi i Menaxhimit te Studenteve</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="students.html">Studentet</a></li>
+        <li><a href="courses.html">Lendet</a></li>
+        <li><a href="contact.html">Kontakti</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Lista e studenteve</h2>
+      <p>Ketu shihni te gjithe studentet e regjistruar ne sistem.</p>
+
+      <p>
+        <label for="search-student">Kerko student:</label><br>
+        <input type="text" id="search-student" placeholder="Shkruaj emrin">
+      </p>
+
+      <table border="1" id="students-table">
+        <caption>Studentet e regjistruar</caption>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Emri</th>
+            <th>Drejtimi</th>
+            <th>Viti</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1001</td>
+            <td>Arben Krasniqi</td>
+            <td>Shkenca Kompjuterike</td>
+            <td>2</td>
+            <td>arben@student.com</td>
+          </tr>
+          <tr>
+            <td>1002</td>
+            <td>Lira Bytyqi</td>
+            <td>Inxhinieri Softuerike</td>
+            <td>3</td>
+            <td>lira@student.com</td>
+          </tr>
+          <tr>
+            <td>1003</td>
+            <td>Granit Morina</td>
+            <td>Ekonomi</td>
+            <td>1</td>
+            <td>granit@student.com</td>
+          </tr>
+          <tr>
+            <td>1004</td>
+            <td>Elira Gashi</td>
+            <td>Shkenca Kompjuterike</td>
+            <td>4</td>
+            <td>elira@student.com</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Shto student te ri</h2>
+
+      <form id="add-student-form" action="#" method="post">
+
+        <p>
+          <label for="student-id">ID:</label><br>
+          <input type="number" id="student-id" name="id" required>
+        </p>
+
+        <p>
+          <label for="student-name">Emri dhe mbiemri:</label><br>
+          <input type="text" id="student-name" name="emri" required>
+        </p>
+
+        <p>
+          <label for="student-email">Email:</label><br>
+          <input type="email" id="student-email" name="email" required>
+        </p>
+
+        <p>
+          <label for="student-major">Drejtimi:</label><br>
+          <select id="student-major" name="drejtimi">
+            <option value="Shkenca Kompjuterike">Shkenca Kompjuterike</option>
+            <option value="Inxhinieri Softuerike">Inxhinieri Softuerike</option>
+            <option value="Ekonomi">Ekonomi</option>
+            <option value="Drejtesi">Drejtesi</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="student-year">Viti i studimeve:</label><br>
+          <input type="number" id="student-year" name="viti" min="1" max="5" value="1">
+        </p>
+
+        <p>
+          <button type="submit">Shto studentin</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Sistemi i Menaxhimit te Studenteve &copy; 2026</p>
+    <p>Projekt grupor - HTML, CSS, JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
