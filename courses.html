@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lendet - Sistemi i Menaxhimit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistemi i Menaxhimit te Studenteve</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="students.html">Studentet</a></li>
+        <li><a href="courses.html">Lendet</a></li>
+        <li><a href="contact.html">Kontakti</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Lista e lendeve</h2>
+      <p>Ketu shihni te gjitha lendet qe ofrohen ne universitet.</p>
+
+      <p>
+        <label for="search-course">Kerko lende:</label><br>
+        <input type="text" id="search-course" placeholder="Shkruaj emrin e lendes">
+      </p>
+
+      <table border="1" id="courses-table">
+        <caption>Lendet aktive</caption>
+        <thead>
+          <tr>
+            <th>Kodi</th>
+            <th>Emri i lendes</th>
+            <th>Profesori</th>
+            <th>Kreditet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>CS101</td>
+            <td>Programim ne Java</td>
+            <td>Prof. Hoxha</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td>CS201</td>
+            <td>Sistemet Operative</td>
+            <td>Prof. Krasniqi</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td>MA101</td>
+            <td>Matematike</td>
+            <td>Prof. Berisha</td>
+            <td>5</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Shto lende te re</h2>
+
+      <form id="add-course-form" action="#" method="post">
+
+        <p>
+          <label for="course-code">Kodi:</label><br>
+          <input type="text" id="course-code" name="kodi" required>
+        </p>
+
+        <p>
+          <label for="course-name">Emri i lendes:</label><br>
+          <input type="text" id="course-name" name="emri" required>
+        </p>
+
+        <p>
+          <label for="course-professor">Profesori:</label><br>
+          <input type="text" id="course-professor" name="profesori" required>
+        </p>
+
+        <p>
+          <label for="course-credits">Kreditet:</label><br>
+          <input type="number" id="course-credits" name="kreditet" min="1" max="10" value="6">
+        </p>
+
+        <p>
+          <button type="submit">Shto lenden</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Sistemi i Menaxhimit te Studenteve &copy; 2026</p>
+    <p>Projekt grupor - HTML, CSS, JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

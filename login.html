@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hyrje - Sistemi i Menaxhimit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistemi i Menaxhimit te Studenteve</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="students.html">Studentet</a></li>
+        <li><a href="courses.html">Lendet</a></li>
+        <li><a href="contact.html">Kontakti</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Hyrje</h2>
+
+      <form id="login-form" action="#" method="post">
+
+        <p>
+          <label for="login-email">Email:</label><br>
+          <input type="email" id="login-email" name="email" required>
+        </p>
+
+        <p>
+          <label for="login-password">Fjalekalimi:</label><br>
+          <input type="password" id="login-password" name="fjalekalimi" required>
+        </p>
+
+        <p>
+          <input type="checkbox" id="remember-me" name="remember">
+          <label for="remember-me">Me mbaj te kycur</label>
+        </p>
+
+        <p>
+          <button type="submit">Hyr</button>
+        </p>
+
+      </form>
+    </section>
+
+    <section>
+      <h2>Regjistrohu</h2>
+
+      <form id="register-form" action="#" method="post">
+
+        <p>
+          <label for="register-name">Emri dhe mbiemri:</label><br>
+          <input type="text" id="register-name" name="emri" required>
+        </p>
+
+        <p>
+          <label for="register-email">Email:</label><br>
+          <input type="email" id="register-email" name="email" required>
+        </p>
+
+        <p>
+          <label for="register-password">Fjalekalimi:</label><br>
+          <input type="password" id="register-password" name="fjalekalimi" minlength="8" required>
+        </p>
+
+        <p>
+          <label for="register-confirm">Konfirmo fjalekalimin:</label><br>
+          <input type="password" id="register-confirm" name="konfirmimi" minlength="8" required>
+        </p>
+
+        <p>
+          <label for="register-role">Roli:</label><br>
+          <select id="register-role" name="roli">
+            <option value="student">Student</option>
+            <option value="professor">Profesor</option>
+            <option value="admin">Administrator</option>
+          </select>
+        </p>
+
+        <p>
+          <input type="checkbox" id="accept-terms" name="kushtet" required>
+          <label for="accept-terms">I pranoj kushtet e perdorimit</label>
+        </p>
+
+        <p>
+          <button type="submit">Krijo llogarine</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Sistemi i Menaxhimit te Studenteve &copy; 2026</p>
+    <p>Projekt grupor - HTML, CSS, JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

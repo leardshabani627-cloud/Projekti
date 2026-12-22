@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakti - Sistemi i Menaxhimit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistemi i Menaxhimit te Studenteve</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="students.html">Studentet</a></li>
+        <li><a href="courses.html">Lendet</a></li>
+        <li><a href="contact.html">Kontakti</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Na kontaktoni</h2>
+      <p>Per pyetje ose probleme me sistemin, na shkruani ne formen me poshte.</p>
+
+      <form id="contact-form" action="#" method="post">
+
+        <p>
+          <label for="contact-name">Emri dhe mbiemri:</label><br>
+          <input type="text" id="contact-name" name="emri" required>
+        </p>
+
+        <p>
+          <label for="contact-email">Email:</label><br>
+          <input type="email" id="contact-email" name="email" required>
+        </p>
+
+        <p>
+          <label for="contact-subject">Subjekti:</label><br>
+          <input type="text" id="contact-subject" name="subjekti" required>
+        </p>
+
+        <p>
+          <label for="contact-message">Mesazhi:</label><br>
+          <textarea id="contact-message" name="mesazhi" rows="6" cols="50" required></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Dergo mesazhin</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+    <section>
+      <h2>Lini nje vleresim</h2>
+      <p>Na tregoni si ju duket sistemi.</p>
+
+      <form id="feedback-form" action="#" method="post">
+
+        <p>
+          <label for="feedback-name">Emri:</label><br>
+          <input type="text" id="feedback-name" name="emri" required>
+        </p>
+
+        <p>
+          Vleresimi:<br>
+          <input type="radio" id="rating-1" name="vleresimi" value="1">
+          <label for="rating-1">1</label>
+
+          <input type="radio" id="rating-2" name="vleresimi" value="2">
+          <label for="rating-2">2</label>
+
+          <input type="radio" id="rating-3" name="vleresimi" value="3">
+          <label for="rating-3">3</label>
+
+          <input type="radio" id="rating-4" name="vleresimi" value="4">
+          <label for="rating-4">4</label>
+
+          <input type="radio" id="rating-5" name="vleresimi" value="5" checked>
+          <label for="rating-5">5</label>
+        </p>
+
+        <p>
+          <label for="feedback-comment">Komenti:</label><br>
+          <textarea id="feedback-comment" name="komenti" rows="4" cols="50"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Dergo vleresimin</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Sistemi i Menaxhimit te Studenteve &copy; 2026</p>
+    <p>Projekt grupor - HTML, CSS, JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
