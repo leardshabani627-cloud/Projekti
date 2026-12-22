@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Sistemi i Menaxhimit</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistemi i Menaxhimit te Studenteve</h1>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="students.html">Studentet</a></li>
+        <li><a href="courses.html">Lendet</a></li>
+        <li><a href="contact.html">Kontakti</a></li>
+        <li><a href="login.html">Hyrje</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Paneli i administratorit</h2>
+      <p>Ketu mund te regjistrosh nota dhe te shohesh perfundimet e fundit.</p>
+    </section>
+
+    <section>
+      <h2>Notat e fundit</h2>
+      <table border="1" id="grades-table">
+        <caption>Notat e regjistruara</caption>
+        <thead>
+          <tr>
+            <th>ID e studentit</th>
+            <th>Studenti</th>
+            <th>Lenda</th>
+            <th>Nota</th>
+            <th>Data</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1001</td>
+            <td>Arben Krasniqi</td>
+            <td>Programim ne Java</td>
+            <td>9</td>
+            <td>15.12.2026</td>
+          </tr>
+          <tr>
+            <td>1002</td>
+            <td>Lira Bytyqi</td>
+            <td>Sistemet Operative</td>
+            <td>8</td>
+            <td>16.12.2026</td>
+          </tr>
+          <tr>
+            <td>1003</td>
+            <td>Granit Morina</td>
+            <td>Matematike</td>
+            <td>7</td>
+            <td>17.12.2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Regjistro note</h2>
+
+      <form id="add-grade-form" action="#" method="post">
+
+        <p>
+          <label for="grade-student-id">ID e studentit:</label><br>
+          <input type="number" id="grade-student-id" name="student_id" required>
+        </p>
+
+        <p>
+          <label for="grade-course">Lenda:</label><br>
+          <select id="grade-course" name="lenda">
+            <option value="CS101">CS101 - Programim ne Java</option>
+            <option value="CS201">CS201 - Sistemet Operative</option>
+            <option value="MA101">MA101 - Matematike</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="grade-value">Nota (5-10):</label><br>
+          <input type="number" id="grade-value" name="nota" min="5" max="10" required>
+        </p>
+
+        <p>
+          <label for="grade-date">Data:</label><br>
+          <input type="date" id="grade-date" name="data" required>
+        </p>
+
+        <p>
+          <label for="grade-note">Shenim:</label><br>
+          <textarea id="grade-note" name="shenimi" rows="3" cols="40"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Ruaj noten</button>
+          <button type="reset">Pastro</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Sistemi i Menaxhimit te Studenteve &copy; 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
