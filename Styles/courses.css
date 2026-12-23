@@ -1,0 +1,182 @@
+/* Reset i thjeshte */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f5f7;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* Header & navigimi me Flexbox */
+header {
+  background-color: #1f3a5f;
+  color: #fff;
+  padding: 15px 20px;
+}
+
+header h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 5px 8px;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Permbajtja kryesore */
+main {
+  max-width: 960px;
+  margin: 20px auto;
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+section {
+  background-color: #fff;
+  border: 1px solid #d0d5dd;
+  padding: 18px;
+}
+
+section h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #1f3a5f;
+}
+
+section p {
+  margin-bottom: 12px;
+}
+
+/* Inputet dhe butonat */
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  max-width: 360px;
+  padding: 7px 9px;
+  border: 1px solid #999;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1f3a5f;
+}
+
+button {
+  padding: 7px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid #1f3a5f;
+  background-color: #1f3a5f;
+  color: #fff;
+  margin-right: 6px;
+}
+
+button:hover {
+  background-color: #162a45;
+}
+
+button[type="reset"] {
+  background-color: #e4e7ec;
+  color: #222;
+  border-color: #999;
+}
+
+button[type="reset"]:hover {
+  background-color: #d0d5dd;
+}
+
+/* Tabela */
+#courses-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+#courses-table caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+#courses-table th,
+#courses-table td {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+#courses-table thead {
+  background-color: #e9eef5;
+}
+
+#courses-table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 14px;
+  margin-top: 25px;
+  background-color: #e4e7ec;
+  color: #444;
+  font-size: 13px;
+}
+
+/* Responsiviteti per telefona */
+@media (max-width: 600px) {
+  header {
+    padding: 12px 15px;
+  }
+
+  header h1 {
+    font-size: 19px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  section {
+    padding: 14px;
+  }
+
+  #courses-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+}
